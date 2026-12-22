@@ -1,0 +1,22 @@
+NOVAMARKET - FORMULARIO DE SOLICITUD DE REGISTRO POR CORREO
+
+ARCHIVOS
+- registro.html
+- css/registro.css
+
+INSTALACION
+1. Copiá registro.html en la misma carpeta donde está index.html.
+2. Copiá la carpeta css (o solamente registro.css dentro de tu carpeta css).
+3. Abrí registro.html en el navegador para revisar el diseño.
+
+ENVIO DE SOLICITUDES
+El formulario está configurado para enviar nombre, apellido, correo y teléfono a:
+yilmermosquera.cardenas@gmail.com
+
+IMPORTANTE: FormSubmit es un servicio externo. En el primer envío, el servicio normalmente manda un correo de confirmación a esa dirección. Hay que abrirlo y confirmar la activación. Revisá también Spam/Correo no deseado.
+
+LIMITACION
+Esta versión envía una solicitud de registro por correo. No crea una cuenta, no guarda usuarios en una base de datos y no permite iniciar sesión. Por seguridad, no solicita ni envía contraseñas. Para cuentas reales habrá que conectar un backend y una base de datos con contraseñas cifradas.
+
+PRIVACIDAD
+Los datos del formulario pasan por FormSubmit para llegar al correo. Antes de publicar el sitio, revisá sus condiciones y agregá una política de privacidad propia.

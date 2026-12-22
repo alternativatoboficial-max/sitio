@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{--ink:#17233b;--muted:#69758b;--primary:#315efb;--primary-dark:#2349d8;--soft:#f4f6fb;--line:#e8ebf2;--shadow:0 12px 35px rgba(25,42,80,.08)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:#fff;font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,calc(100% - 48px));margin-inline:auto}
+.top-strip{padding:9px 16px;text-align:center;color:#fff;background:#17233b;font-size:12px;letter-spacing:.2px}
+.site-header{background:#fff;border-bottom:1px solid var(--line)}
+.header-main{min-height:86px;display:flex;align-items:center;gap:36px}
+.brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0;color:var(--ink);font:800 22px 'Manrope',sans-serif;letter-spacing:-1px}
+.brand-mark{width:36px;height:36px;display:grid;place-items:center;border-radius:12px;color:#fff;background:var(--primary);font-size:20px}
+.brand-light{color:var(--primary);font-weight:500}
+.search{height:46px;display:flex;flex:1;overflow:hidden;border:1px solid #e1e5ee;border-radius:12px;background:#f8f9fc}
+.search input{width:100%;min-width:0;padding:0 16px;border:0;outline:0;background:transparent;color:var(--ink);font:inherit;font-size:14px}
+.search button{width:52px;border:0;color:var(--primary);background:transparent;font-size:29px;cursor:pointer}
+.header-actions{display:flex;align-items:center;gap:18px;color:#536078;font-size:13px;white-space:nowrap}
+.header-actions a:hover,.nav-inner a:hover{color:var(--primary)}
+.header-actions .current{color:var(--primary);font-weight:700}.cart-link{font-weight:700}
+.main-nav{border-top:1px solid #f0f1f5}
+.nav-inner{min-height:48px;display:flex;align-items:center;gap:30px;color:#536078;font-size:13px}
+.nav-inner a:first-child{color:var(--ink);font-weight:700}
+.register-layout{padding-top:55px;padding-bottom:68px;display:grid;grid-template-columns:minmax(0,1fr) minmax(430px,500px);align-items:center;gap:64px}
+.intro{max-width:510px}
+.eyebrow{display:inline-block;color:var(--primary);font-size:10px;font-weight:800;letter-spacing:1.5px}
+.intro h1{margin:14px 0;color:var(--ink);font:800 clamp(34px,4vw,46px)/1.12 'Manrope',sans-serif;letter-spacing:-1.8px}
+.intro h1 span{color:var(--primary)}
+.intro>p{max-width:440px;margin-bottom:26px;color:#65718a;font-size:15px;line-height:1.7}
+.benefits{display:grid;gap:15px;color:#3f4e6b;font-size:13px;font-weight:600}
+.benefits div{display:flex;align-items:center;gap:12px}
+.benefits b{width:36px;height:36px;display:grid;place-items:center;flex-shrink:0;border-radius:12px;background:#f0f3ff;color:var(--primary)}
+.note{margin-top:32px;padding:15px;display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:14px;background:#f8f9ff}
+.note-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:var(--primary);color:#fff;font:800 20px 'Manrope',sans-serif}
+.note strong,.note small{display:block}.note strong{font-size:12px}.note small{margin-top:4px;color:var(--muted);font-size:11px}
+.register-card{padding:34px;border:1px solid var(--line);border-radius:20px;background:#fff;box-shadow:var(--shadow)}
+.card-heading{margin-bottom:24px}
+.card-heading h2{margin:8px 0 6px;color:var(--ink);font:800 27px 'Manrope',sans-serif;letter-spacing:-.8px}
+.card-heading p{margin:0;color:var(--muted);font-size:13px}
+#registerForm{display:grid;gap:16px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.field{display:grid;gap:7px}
+.field label{color:#34425e;font-size:12px;font-weight:700}
+.field label span{color:#98a2b4;font-weight:400}
+.field input{width:100%;height:46px;padding:0 13px;border:1px solid #dfe5ef;border-radius:9px;outline:none;background:#fafbfe;color:var(--ink);font:400 13px 'DM Sans',sans-serif;transition:border-color .18s,box-shadow .18s,background .18s}
+.field input::placeholder{color:#a0aabd}
+.field input:focus{border-color:var(--primary);background:#fff;box-shadow:0 0 0 3px rgba(49,94,251,.09)}
+.terms{display:flex;align-items:flex-start;gap:9px;color:#75819a;font-size:11px;line-height:1.55}
+.terms input{margin:2px 0 0;accent-color:var(--primary)}
+.terms a,.login-prompt a{color:var(--primary);font-weight:700}
+.primary-button{min-height:48px;padding:0 21px;display:inline-flex;align-items:center;justify-content:center;gap:18px;border:0;border-radius:11px;color:#fff;background:var(--primary);font:700 13px 'DM Sans',sans-serif;cursor:pointer;transition:.2s ease}
+.primary-button:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.primary-button span{font-size:19px}
+.login-prompt{margin:20px 0 0;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);text-align:center;font-size:12px}
+.site-footer{padding:32px 0 25px;color:#c5ccda;background:#17233b}
+.footer-content{display:flex;flex-direction:column;align-items:center;text-align:center}
+.footer-brand{color:#fff}.footer-brand .brand-light{color:#aebfff}
+.footer-content>p{margin:12px 0 18px;color:#aab4c7;font-size:12px}
+.footer-content small{color:#7f8ba2;font-size:10px}
+@media(max-width:900px){.header-main{gap:18px}.header-actions{gap:10px}.register-layout{grid-template-columns:1fr 1fr;gap:28px}.register-card{padding:26px}}
+@media(max-width:700px){.container{width:min(100% - 30px,1160px)}.header-main{min-height:auto;padding:16px 0 14px;flex-wrap:wrap;gap:13px}.brand{font-size:20px}.search{order:3;flex-basis:100%;height:43px}.header-actions{margin-left:auto;font-size:12px}.header-actions a:not(.cart-link){display:none}.nav-inner{min-height:43px;gap:20px;overflow-x:auto;white-space:nowrap;font-size:11px}.register-layout{grid-template-columns:1fr;gap:28px;padding-top:34px;padding-bottom:45px}.intro{max-width:none;text-align:center}.intro h1,.intro>p{margin-left:auto;margin-right:auto}.benefits{width:fit-content;margin:22px auto 0;text-align:left}.note{max-width:390px;margin:28px auto 0;text-align:left}}
+@media(max-width:480px){.register-card{padding:23px 18px}.form-row{grid-template-columns:1fr}.intro h1{font-size:34px}}
